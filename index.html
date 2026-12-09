@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Looping Image Slideshow</title>
+<script src="index.js" defer></script>                  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <h1>Hoops with Goats 🐐</h1>
+    <p>Five images play in order on a canvas and start over after the last one, without stopping. Drag the slider to change how long each image stays on screen.</p>
+  </header>
+
+  <div class="screen">
+    <canvas id="stage" width="1280" height="720" aria-label="Slideshow canvas"></canvas>
+    <div class="cap"><span id="title">Loading images…</span><span>Image <b id="count">–</b></span></div>
+  </div>
+
+
+  <div class="controls">
+    <div class="btns">
+      <button id="prev" aria-label="Previous image">‹ </button>
+      <button id="play" aria-pressed="true">Pause</button>
+      <button id="next" aria-label="Next image">›</button>
+    </div>
+    <div class="speed">
+      <label for="speed"><span>Time per image</span><output id="speedOut" for="speed">1.5 s</output></label>
+      <input type="range" id="speed" min="250" max="5000" step="250" value="1500">
+      <div class="ends"><span>Faster</span><span>Slower</span></div>
+    </div>
+  </div>
+
+  <div class="tray" id="tray">
+    <!-- <button data-i="0" aria-label="steph curry Davidson"><img alt="steph curry Davidson" src="..tables/stephCurryDavidson.jpg"></button> -->
+
+    <button data-i="0" aria-label="steph curry Davidson"><img alt="steph curry Davidson" src="../tables/stephCurryDavidson.jpg"></button>
+    <button data-i="1" aria-label="young Mike"><img alt="young Mike" src="../tables/youngMike.jpg"></button>
+
+    <button data-i="2" aria-label="steph shoots over wemby"><img alt="steph shoots over wemby" src="../tables/stephCurryOverWemby.jpg"></button>
+
+        
+    <button data-i="3" aria-label="MJ and Kobe"><img alt="MJ and Kobe" src="../tables/MJAndKobe.jpg"></button>
+    
+    <button data-i="4" aria-label="Come fly with me"><img alt="Come fly with me" src="../tables/MJComeFlyWithMe.jpg"></button>
+
+    <button data-i="5" aria-label="Steph cross Chris"><img alt="Steph cross Chris" src="../tables/curry_crossPaul.jpg"></button>
+  </div>
+
+
+  
+</div>
+
+
+</body>
+</html>
