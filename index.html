@@ -14,10 +14,19 @@
 
 <div class="wrap">
   <header>
-    <h1>Hoops with Goats 🐐</h1>
-    <p>Five images play in order on a canvas and start over after the last one, without stopping. Drag the slider to change how long each image stays on screen.</p>
+    <h1 class="title">Hoops with Goats 🐐</h1>
   </header>
-
+  <nav class="nav">
+    <ul class="nav-list">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <aside class="aside">
+    <p>Images of Michael Jordan and Stephen Curry with a splash of Kobe Bryant play in order on a canvas and start over after the last one, without stopping. Drag the slider to change how long each image stays on screen.</p>
+  </aside>
+  
   <div class="screen">
     <canvas id="stage" width="1280" height="720" aria-label="Slideshow canvas"></canvas>
     <div class="cap"><span id="title">Loading images…</span><span>Image <b id="count">–</b></span></div>
@@ -38,7 +47,6 @@
   </div>
 
   <div class="tray" id="tray">
-    <!-- <button data-i="0" aria-label="steph curry Davidson"><img alt="steph curry Davidson" src="..tables/stephCurryDavidson.jpg"></button> -->
 
     <button data-i="0" aria-label="steph curry Davidson"><img alt="steph curry Davidson" src="../tables/stephCurryDavidson.jpg"></button>
     <button data-i="1" aria-label="young Mike"><img alt="young Mike" src="../tables/youngMike.jpg"></button>
@@ -53,7 +61,9 @@
     <button data-i="5" aria-label="Steph cross Chris"><img alt="Steph cross Chris" src="../tables/curry_crossPaul.jpg"></button>
   </div>
 
-
+  <footer>
+    <p>&copy; 2023 Hoops with Goats. All rights reserved.</p>
+  </footer>
   
 </div>
 
