@@ -199,3 +199,25 @@ input[type="range"] {
 .tray button.on img {
   opacity: 1;
 }
+
+.nav {
+  background-color: #222;
+  padding: 0 1rem;
+}
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-list a {
+  display: block;
+  padding: 1rem 0;
+  color: #fff;
+  text-decoration: none;
+}
+.nav-list a:hover {
+  color: var(--lamp);
+}
