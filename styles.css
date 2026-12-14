@@ -221,3 +221,32 @@ input[type="range"] {
 .nav-list a:hover {
   color: var(--lamp);
 }
+
+.player {
+  padding: 2rem 0;
+}
+
+.player-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.player-gallery figure {
+  margin: 0;
+}
+
+.player-gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover; /* crops images to the same height without stretching them */
+  border-radius: 8px;
+  display: block;
+}
+
+.player-gallery figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
